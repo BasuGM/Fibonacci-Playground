@@ -71,7 +71,7 @@ export function Preview({ j }: { j: number }) {
               [205, 117, 10],
             ].map(([x, y, w]) => (
               <rect
-                key={w + y}
+                key={`${x},${y}`}
                 x={x}
                 y={y}
                 width={w}
